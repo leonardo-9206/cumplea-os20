@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Feliz Cumpleaños 🎂</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <audio id="bgMusic" src="sonido/music.mp3" loop></audio>
+
+  <div id="particles"></div>
+
+  <div class="scene">
+    <div class="cake-container">
+      <img src="img/pastel.png" alt="Pastel" class="cake" />
+
+      <div class="candle candle-1"><div class="flame"></div></div>
+      <div class="candle candle-2"><div class="flame"></div></div>
+      <div class="candle candle-3"><div class="flame"></div></div>
+
+      <div class="glow"></div>
+    </div>
+
+    <button id="micBtn">🎤 Sopla las velas</button>
+    <p class="instruction">Pide un deseo y sopla las velas corazón 💖</p>
+  </div>
+
+  <!-- Overlay flotante -->
+  <div id="finalMessage" class="birthday-message overlay">
+    <p>Feliz cumpleaños, mi amor 💖✨</p>
+    <img src="img/tarjeta_cumple.png" alt="Tarjeta de cumpleaños" class="final-card-img">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
